@@ -12,14 +12,11 @@ export default function App() {
   });
 
   return (
-    <div className="flex flex-col h-screen max-w-4xl mx-auto">
+    <div>
       {/* メッセージ領域 */}
-      <div className="flex-1 overflow-auto p-4 space-y-2">
+      <div>
         {messages.map((message) => (
-          <div
-            key={message.id}
-            className="whitespace-pre-wrap bg-white dark:bg-zinc-800 text-black dark:text-white p-4 rounded shadow"
-          >
+          <div key={message.id}>
             {message.role === "user" ? "User: " : "AI: "}
             {message.parts.map((part, i) => {
               switch (part.type) {
@@ -32,7 +29,7 @@ export default function App() {
       </div>
 
       {/* インプット領域 */}
-      <div className="mt-4 border-t border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-900 p-4">
+      <div>
         <form
           onSubmit={(e) => {
             e.preventDefault();
@@ -41,7 +38,6 @@ export default function App() {
           }}
         >
           <input
-            className="w-full bg-white dark:bg-zinc-800 text-black dark:text-white p-3 border border-zinc-300 dark:border-zinc-700 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
             value={input}
             placeholder="何か入力してください"
             onChange={(e) => setInput(e.currentTarget.value)}
