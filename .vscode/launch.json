@@ -10,7 +10,7 @@
       "name": "Debug Frontend",
       "url": "http://localhost:5173",
       "webRoot": "${workspaceFolder}/frontend",
-      "preLaunchTask": "Start Frontend Dev Server",
+      "preLaunchTask": "Start All Servers",
       "serverReadyAction": {
         "pattern": "Local:.*http://localhost:([0-9]+)",
         "uriFormat": "http://localhost:%s",
